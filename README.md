@@ -30,11 +30,16 @@
   - [5.1. 更新 main](#51-更新-main)
   - [5.2. 合并上游更新到 develop_tora](#52-合并上游更新到-develop_tora)
   - [5.3. 处理合并冲突](#53-处理合并冲突)
-- [6. 仓库结构](#6-仓库结构)
-- [7. 许可证](#7-许可证)
-- [8. 版权](#8-版权)
-- [9. 引用](#9-引用)
-- [10. 联系方式与反馈](#10-联系方式与反馈)
+- [6. 架构与代码导读](#6-架构与代码导读)
+  - [6.1. 整体架构](#61-整体架构)
+  - [6.2. 几何处理管线](#62-几何处理管线)
+  - [6.3. GPU 计算](#63-gpu-计算)
+  - [6.4. 构建流程](#64-构建流程)
+- [7. 仓库结构](#7-仓库结构)
+- [8. 许可证](#8-许可证)
+- [9. 版权](#9-版权)
+- [10. 引用](#10-引用)
+- [11. 联系方式与反馈](#11-联系方式与反馈)
 
 ## 1. 项目简介
 
@@ -241,7 +246,45 @@ git merge --continue
 
 要放弃本次未完成的合并，执行 `git merge --abort`。子模块冲突时先确认应使用的子模块提交，再进入子模块核查兼容性，不能仅凭冲突标记自动选版本。
 
-## 6. 仓库结构
+## 6. 架构与代码导读
+
+本章用四张图串起 MeshLab 的代码结构：先看整体分层，再顺着一次滤镜调用看数据流，GPU 计算与构建流程单独展开。各图的可编辑源文件（`.drawio`）在 [diagrams](diagrams) 目录，与 [images](images) 下的导出 PNG 同名对应，改图时改源文件后重新导出即可。
+
+关于 GPU 计算的完整分析——哪些滤镜真的用 GPU 做了几何计算、框架如何为插件供给离屏 GL 上下文、为何排查结论是 CUDA/OpenCL/compute shader 均为零——见 [GPU几何处理算法分析.md](GPU几何处理算法分析.md)。
+
+### 6.1. 整体架构
+
+<p align="center">
+  <img src="./images/MeshLab_整体架构.png" alt="MeshLab 整体架构" width="100%">
+</p>
+
+<p align="center">meshlab.exe → meshlab-common-gui → meshlab-common（公共库）→ vcglib + external；75 个插件 DLL 全部只链接 meshlab-common，经 QPluginLoader 运行期加载</p>
+
+### 6.2. 几何处理管线
+
+<p align="center">
+  <img src="./images/MeshLab_几何处理管线.png" alt="MeshLab 几何处理管线" width="100%">
+</p>
+
+<p align="center">一次滤镜调用的完整链路：用户发起 → RichParameter 参数收集 → iFilter->applyFilter 分发 → 插件取 md.mm() 当前层 → 直接调用 vcglib 静态算法 → 后置条件掩码返回；右侧为 MeshDocument / MeshModel / CMeshO 三级数据结构宿主关系</p>
+
+### 6.3. GPU 计算
+
+<p align="center">
+  <img src="./images/MeshLab_GPU计算路径.png" alt="MeshLab GPU 计算路径" width="100%">
+</p>
+
+<p align="center">全部 GPU 计算走同一 GPGPU 套路：网格 → 离屏 GL 上下文 → GLSL 光栅化到 FBO → glReadPixels 回读 → 写回网格；按纯 GPU 计算 / 混合式 / 仅渲染分三类，CUDA、OpenCL、compute shader 排查计数均为 0</p>
+
+### 6.4. 构建流程
+
+<p align="center">
+  <img src="./images/MeshLab_构建流程.png" alt="MeshLab 构建流程" width="100%">
+</p>
+
+<p align="center">configure.ps1 生成 VS 工程 → INSTALL 目标编译部署 → windeployqt 部署 Qt → NSIS 打包；各步骤的具体命令与常见问题见第 3 节</p>
+
+## 7. 仓库结构
 
 - [docs](docs)：生成 MeshLab 文档的 doxygen 脚本；
 - `sample` 与 `textures`：测试用的网格与图像；
@@ -252,18 +295,18 @@ git merge --continue
 
 `src` 下依次是 CMake 辅助脚本（`cmake`）、外部库配置（`external`）、公共工具（`common`）、GUI 与核心（`meshlab`）、插件（`meshlabplugins`）、Windows OpenGL 兼容层（`use_cpu_opengl`）以及 VCGlib 子模块（`vcglib`）。
 
-## 7. 许可证
+## 8. 许可证
 
 MeshLab 源码基于 [GPL 许可证](LICENSE.txt) 发布。
 
-## 8. 版权
+## 9. 版权
 
 ```text
 MeshLab - https://www.meshlab.net
 Copyright (C) 2005-2021 Visual Computing Lab, ISTI - Italian National Research Council.
 ```
 
-## 9. 引用
+## 10. 引用
 
 使用本工具时，请从官网 <https://www.meshlab.net/#references> 列出的文献中选择引用；至少引用：
 
@@ -276,7 +319,7 @@ Copyright (C) 2005-2021 Visual Computing Lab, ISTI - Italian National Research C
 }
 ```
 
-## 10. 联系方式与反馈
+## 11. 联系方式与反馈
 
 - Paolo Cignoni (paolo.cignoni (at) isti.cnr.it)
 - Alessandro Muntoni (alessandro.muntoni (at) isti.cnr.it)

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-08T00:00:00.000Z" agent="Claude" version="24.0.0">
+  <diagram id="meshlab-pipeline" name="几何处理管线">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B2130;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="-40" width="1700" height="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-title" value="MeshLab 几何处理管线（Filter 调用链与数据结构）" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="800" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-sub" value="Source: mainwindow_RunTime.cpp:723,1082 | filter_plugin.h:43,193-198 | cleanfilter.cpp:414-587 | mesh_model.h:204 | cmesh.h:126-128" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="200" y="54" width="1200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-s1" value="&lt;div style='text-align:left;font-size:11px'&gt;&lt;b&gt;1. 用户发起滤镜&lt;/b&gt;（菜单 / 滤镜脚本）&lt;br&gt;MainWindow 运行期调度（mainwindow_RunTime.cpp:723；脚本批处理 :1082）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#223247;strokeColor=#6C9BD1;strokeWidth=2;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacing=6;spacingLeft=10;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="120" y="120" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-s2" value="&lt;div style='text-align:left;font-size:11px'&gt;&lt;b&gt;2. 参数收集&lt;/b&gt;：插件在 initParameterList 中声明 RichParameterList；GUI 层（common_gui）经 RichParameterListDialog 生成对话框供用户填写&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#223247;strokeColor=#6C9BD1;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacing=6;spacingLeft=10;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="120" y="240" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-s3" value="&lt;div style='text-align:left;font-size:11px'&gt;&lt;b&gt;3. 框架分发&lt;/b&gt;：iFilter-&amp;gt;applyFilter(action, params, *meshDoc(), postCondMask, QCallBack)（mainwindow_RunTime.cpp:723）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#223247;strokeColor=#6C9BD1;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacing=6;spacingLeft=10;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="120" y="360" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-s4" value="&lt;div style='text-align:left;font-size:11px'&gt;&lt;b&gt;4. 插件接口&lt;/b&gt;：FilterPlugin::applyFilter（纯虚，filter_plugin.h:193-198；基类 MeshLabPlugin，filter_plugin.h:43；前置条件 getPreConditions :126；FilterClass 21 类位掩码 :50-73）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#223247;strokeColor=#6C9BD1;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacing=6;spacingLeft=10;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="120" y="480" width="560" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-s5" value="&lt;div style='text-align:left;font-size:11px'&gt;&lt;b&gt;5. 取当前网格层&lt;/b&gt;：MeshModel&amp;amp; m = *(md.mm())（示例 filter_clean/cleanfilter.cpp:414-421）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#223247;strokeColor=#6C9BD1;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacing=6;spacingLeft=10;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="120" y="610" width="560" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-s6" value="&lt;div style='text-align:left;font-size:11px'&gt;&lt;b&gt;6. 直接调用 vcglib 静态算法&lt;/b&gt;（在 m.cm 上）：tri::Clean&amp;lt;CMeshO&amp;gt;::RemoveDuplicateVertex（cleanfilter.cpp:587）；Allocator&amp;lt;CMeshO&amp;gt;::CompactEveryVector（:424）；tri::Stat&amp;lt;CMeshO&amp;gt;::ComputePerVertexQualityMinMax（:328）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#173B3B;strokeColor=#4FD1C5;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacing=6;spacingLeft=10;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="120" y="720" width="560" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-s7" value="&lt;div style='text-align:left;font-size:11px'&gt;&lt;b&gt;7. 返回&lt;/b&gt;：postConditionMask 后置条件掩码（filter_plugin.h:197）+ cb 进度回调；框架据此刷新视图与图层状态&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1C3A2A;strokeColor=#68D391;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacing=6;spacingLeft=10;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="120" y="860" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-d1" value="&lt;div style='text-align:center;font-weight:bold;font-size:13px'&gt;MeshDocument（场景/多图层）&lt;/div&gt;&lt;hr style='border-color:#B794F4' /&gt;&lt;div style='text-align:left;font-size:10px;line-height:1.5'&gt;- meshList : std::list&amp;lt;MeshModel&amp;gt;（mesh_document.h:187）&lt;br&gt;+ mm() : 当前 MeshModel（:119）&lt;br&gt;+ addNewMesh(const CMeshO&amp;amp;, ...)（:142）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E2547;strokeColor=#B794F4;fontColor=#FFFFFF;align=left;verticalAlign=top;spacing=6;spacingLeft=8;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="880" y="360" width="600" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-d2" value="&lt;div style='text-align:center;font-weight:bold;font-size:13px'&gt;MeshModel（单层网格宿主）&lt;/div&gt;&lt;hr style='border-color:#B794F4' /&gt;&lt;div style='text-align:left;font-size:10px;line-height:1.5'&gt;- cm : CMeshO（mesh_model.h:204）&lt;br&gt;外加图层元数据、可见性/状态管理、文件信息&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E2547;strokeColor=#B794F4;fontColor=#FFFFFF;align=left;verticalAlign=top;spacing=6;spacingLeft=8;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="880" y="560" width="600" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-d3" value="&lt;div style='text-align:center;font-weight:bold;font-size:13px'&gt;CMeshO（网格数据本体）&lt;/div&gt;&lt;hr style='border-color:#4FD1C5' /&gt;&lt;div style='text-align:left;font-size:10px;line-height:1.5'&gt;class CMeshO : public vcg::tri::TriMesh&amp;lt;&lt;br&gt;vertex::vector_ocf&amp;lt;CVertexO&amp;gt;, face::vector_ocf&amp;lt;CFaceO&amp;gt; &amp;gt;（cmesh.h:126-128）&lt;br&gt;顶点/面属性经 OCF 动态属性容器存取&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#173B3B;strokeColor=#4FD1C5;fontColor=#FFFFFF;align=left;verticalAlign=top;spacing=6;spacingLeft=8;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="880" y="740" width="600" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-d4" value="&lt;div style='text-align:center;font-weight:bold;font-size:13px'&gt;vcglib 模板算法（头文件）&lt;/div&gt;&lt;hr style='border-color:#4FD1C5' /&gt;&lt;div style='text-align:left;font-size:10px;line-height:1.5'&gt;vcg::tri::Clean / Allocator / Stat / Smooth 等静态模板&lt;br&gt;插件不经中间抽象层直接操作 vcglib 数据结构&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#173B3B;strokeColor=#4FD1C5;fontColor=#FFFFFF;align=left;verticalAlign=top;spacing=6;spacingLeft=8;fontSize=11;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="880" y="920" width="600" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-note" value="插件加载：PluginManager（common 层）经 QPluginLoader 把 75 个插件 DLL 载入框架；FilterPluginContainer 等容器按类型聚合插件（src/common/plugins/containers/）" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=11;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="120" y="980" width="700" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s1" target="p2-s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s2" target="p2-s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s3" target="p2-s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s4" target="p2-s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s5" target="p2-s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s6" target="p2-s7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f7" value="md.mm() 取当前层" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p2-s5" target="p2-d1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="645" />
+              <mxPoint x="760" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-f8" value="持有" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=diamondThin;endFill=1;endSize=12;strokeWidth=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d1" target="p2-d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f9" value="内嵌" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=diamondThin;endFill=1;endSize=12;strokeWidth=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d2" target="p2-d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-f10" value="实例化 / 依赖" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d3" target="p2-d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-legend" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B2130;strokeColor=#A9B4C4;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1050" width="1360" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lg1" value="" style="rounded=0;html=1;fillColor=#223247;strokeColor=#6C9BD1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1078" width="16" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lgt1" value="调用步骤（粗描边 = 入口）" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="162" y="1074" width="190" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lg2" value="" style="rounded=0;html=1;fillColor=#2E2547;strokeColor=#B794F4;" vertex="1" parent="1">
+          <mxGeometry x="370" y="1078" width="16" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lgt2" value="数据结构（MeshDocument / MeshModel）" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="392" y="1074" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lg3" value="" style="rounded=0;html=1;fillColor=#173B3B;strokeColor=#4FD1C5;" vertex="1" parent="1">
+          <mxGeometry x="670" y="1078" width="16" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lgt3" value="vcglib 网格与算法" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="692" y="1074" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lg4" value="" style="rounded=0;html=1;fillColor=#1C3A2A;strokeColor=#68D391;" vertex="1" parent="1">
+          <mxGeometry x="860" y="1078" width="16" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lgt4" value="返回/收尾" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="882" y="1074" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-lgt5" value="实线箭头 = 调用顺序；菱形 = 持有/内嵌；虚线箭头 = 依赖/查询" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="1074" width="460" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
