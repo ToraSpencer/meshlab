@@ -44,28 +44,28 @@
         <mxCell id="p6-note" value="两侧类型由模板形参在编译期绑定：VCGlib 不定义具体网格类型，只提供「组件 → TriMesh → 算法」的泛型机制；具体类型（CVertexO 等）全部由使用方（MeshLab）在 cmesh.h 中拼装" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=11;fontStyle=2;" vertex="1" parent="1">
           <mxGeometry x="80" y="720" width="1420" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="p6-e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-s1" target="p6-s2">
+        <mxCell id="p6-e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-s1" target="p6-s2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p6-e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-s2" target="p6-s3">
+        <mxCell id="p6-e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-s2" target="p6-s3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p6-e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-s3" target="p6-s4">
+        <mxCell id="p6-e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-s3" target="p6-s4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p6-e4" value="实例化" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p6-s2" target="p6-m1">
+        <mxCell id="p6-e4" value="实例化" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p6-s2" target="p6-m1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p6-e5" value="继承" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=10;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p6-s3" target="p6-m2">
+        <mxCell id="p6-e5" value="继承" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p6-s3" target="p6-m2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p6-e6" value="静态调用" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p6-s4" target="p6-m3">
+        <mxCell id="p6-e6" value="静态调用" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p6-s4" target="p6-m3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p6-e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-m1" target="p6-m2">
+        <mxCell id="p6-e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-m1" target="p6-m2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p6-e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-m2" target="p6-m3">
+        <mxCell id="p6-e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p6-m2" target="p6-m3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="p6-legend" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B2130;strokeColor=#A9B4C4;" vertex="1" parent="1">

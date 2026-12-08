@@ -32,16 +32,16 @@
         <mxCell id="p3-c5" value="&lt;b&gt;写回结果&lt;/b&gt;&lt;br&gt;顶点质量 / BentNormal / 纹理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#223247;strokeColor=#6C9BD1;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacing=4;fontSize=11;arcSize=4;" vertex="1" parent="1">
           <mxGeometry x="1280" y="115" width="260" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="p3-ca1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p3-c1" target="p3-c2">
+        <mxCell id="p3-ca1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p3-c1" target="p3-c2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p3-ca2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p3-c2" target="p3-c3">
+        <mxCell id="p3-ca2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p3-c2" target="p3-c3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p3-ca3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p3-c3" target="p3-c4">
+        <mxCell id="p3-ca3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p3-c3" target="p3-c4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p3-ca4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p3-c4" target="p3-c5">
+        <mxCell id="p3-ca4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p3-c4" target="p3-c5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="p3-h1" value="① 纯 GPU 几何计算（4 个 filter，GPU 完成求交/剥离/重排）" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#4FD1C5;fontSize=13;fontStyle=1;" vertex="1" parent="1">

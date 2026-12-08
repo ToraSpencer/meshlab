@@ -50,25 +50,25 @@
         <mxCell id="p2-note" value="插件加载：PluginManager（common 层）经 QPluginLoader 把 75 个插件 DLL 载入框架；FilterPluginContainer 等容器按类型聚合插件（src/common/plugins/containers/）" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=11;fontStyle=2;" vertex="1" parent="1">
           <mxGeometry x="120" y="980" width="700" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s1" target="p2-s2">
+        <mxCell id="p2-f1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s1" target="p2-s2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s2" target="p2-s3">
+        <mxCell id="p2-f2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s2" target="p2-s3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s3" target="p2-s4">
+        <mxCell id="p2-f3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s3" target="p2-s4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s4" target="p2-s5">
+        <mxCell id="p2-f4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s4" target="p2-s5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s5" target="p2-s6">
+        <mxCell id="p2-f5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s5" target="p2-s6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s6" target="p2-s7">
+        <mxCell id="p2-f6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-s6" target="p2-s7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f7" value="md.mm() 取当前层" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p2-s5" target="p2-d1">
+        <mxCell id="p2-f7" value="md.mm() 取当前层" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="p2-s5" target="p2-d1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="760" y="645" />
@@ -76,13 +76,13 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="p2-f8" value="持有" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=diamondThin;endFill=1;endSize=12;strokeWidth=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d1" target="p2-d2">
+        <mxCell id="p2-f8" value="持有" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=diamondThin;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d1" target="p2-d2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f9" value="内嵌" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=diamondThin;endFill=1;endSize=12;strokeWidth=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d2" target="p2-d3">
+        <mxCell id="p2-f9" value="内嵌" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=diamondThin;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d2" target="p2-d3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p2-f10" value="实例化 / 依赖" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d3" target="p2-d4">
+        <mxCell id="p2-f10" value="实例化 / 依赖" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p2-d3" target="p2-d4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="p2-legend" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B2130;strokeColor=#A9B4C4;" vertex="1" parent="1">

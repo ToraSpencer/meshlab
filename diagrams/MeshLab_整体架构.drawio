@@ -47,10 +47,10 @@
         <mxCell id="p1-ext" value="&lt;div style='text-align:center;font-weight:bold;font-size:13px'&gt;src/external 第三方库&lt;/div&gt;&lt;hr style='border-color:#A9B4C4' /&gt;&lt;div style='text-align:left;font-size:10px;line-height:1.5'&gt;必选：GLEW、EasyExif（源码随仓库携带，随 common 链接）&lt;br&gt;可选 14 项构建时下载（boost、CGAL、embree、qhull、&lt;br&gt;libE57Format、xerces、lib3mf、OpenCTM 等，src/external/CMakeLists.txt:28-93）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2B3340;strokeColor=#A9B4C4;fontColor=#FFFFFF;align=left;verticalAlign=top;spacing=6;spacingLeft=8;fontSize=11;arcSize=4;" vertex="1" parent="1">
           <mxGeometry x="880" y="1100" width="500" height="150" as="geometry" />
         </mxCell>
-        <mxCell id="p1-e1" value="链接" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p1-gui" target="p1-cgui">
+        <mxCell id="p1-e1" value="链接" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p1-gui" target="p1-cgui">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p1-e2" value="链接（也直接链 meshlab-common）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0;exitY=0.5;entryX=0;entryY=0.3;" edge="1" parent="1" source="p1-gui" target="p1-common">
+        <mxCell id="p1-e2" value="链接（也直接链 meshlab-common）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0;exitY=0.5;entryX=0;entryY=0.3;" edge="1" parent="1" source="p1-gui" target="p1-common">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="160" y="190" />
@@ -58,10 +58,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="p1-e3" value="链接" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p1-cgui" target="p1-common">
+        <mxCell id="p1-e3" value="链接" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="p1-cgui" target="p1-common">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p1-e4" value="链接 vcglib target（common/CMakeLists.txt:211）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0;exitY=0.8;entryX=0;entryY=0.5;" edge="1" parent="1" source="p1-common" target="p1-vcg">
+        <mxCell id="p1-e4" value="链接 vcglib target（common/CMakeLists.txt:211）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0;exitY=0.8;entryX=0;entryY=0.5;" edge="1" parent="1" source="p1-common" target="p1-vcg">
           <mxGeometry x="-0.85" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="40" y="704" />
@@ -69,7 +69,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="p1-e5" value="链接 external-glew / external-easyexif" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.8;entryX=1;entryY=0.5;" edge="1" parent="1" source="p1-common" target="p1-ext">
+        <mxCell id="p1-e5" value="链接 external-glew / external-easyexif" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=1;exitY=0.8;entryX=1;entryY=0.5;" edge="1" parent="1" source="p1-common" target="p1-ext">
           <mxGeometry x="-0.85" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1580" y="704" />
@@ -77,22 +77,22 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="p1-e6" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.15;exitY=0;entryX=0.1;entryY=1;" edge="1" parent="1" source="p1-io" target="p1-common">
+        <mxCell id="p1-e6" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.15;exitY=0;entryX=0.1;entryY=1;" edge="1" parent="1" source="p1-io" target="p1-common">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p1-e7" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=0;entryX=0.35;entryY=1;" edge="1" parent="1" source="p1-filter" target="p1-common">
+        <mxCell id="p1-e7" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=0;entryX=0.35;entryY=1;" edge="1" parent="1" source="p1-filter" target="p1-common">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p1-e8" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=0;entryX=0.6;entryY=1;" edge="1" parent="1" source="p1-render" target="p1-common">
+        <mxCell id="p1-e8" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=0;entryX=0.6;entryY=1;" edge="1" parent="1" source="p1-render" target="p1-common">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p1-e9" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=0;entryX=0.8;entryY=1;" edge="1" parent="1" source="p1-decorate" target="p1-common">
+        <mxCell id="p1-e9" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.5;exitY=0;entryX=0.8;entryY=1;" edge="1" parent="1" source="p1-decorate" target="p1-common">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p1-e10" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.85;exitY=0;entryX=0.92;entryY=1;" edge="1" parent="1" source="p1-edit" target="p1-common">
+        <mxCell id="p1-e10" value="链接 meshlab-common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.85;exitY=0;entryX=0.92;entryY=1;" edge="1" parent="1" source="p1-edit" target="p1-common">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p1-e11" value="直接调用 vcg::tri:: 算法（虚线=依赖）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.3;exitY=1;entryX=0.8;entryY=0;" edge="1" parent="1" source="p1-filter" target="p1-vcg">
+        <mxCell id="p1-e11" value="直接调用 vcg::tri:: 算法（虚线=依赖）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.3;exitY=1;entryX=0.8;entryY=0;" edge="1" parent="1" source="p1-filter" target="p1-vcg">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="444" y="1065" />

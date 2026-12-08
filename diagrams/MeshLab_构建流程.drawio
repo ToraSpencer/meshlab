@@ -38,16 +38,16 @@
         <mxCell id="p4-n3" value="&lt;div style='text-align:left;font-size:11px;line-height:1.5'&gt;&lt;b&gt;两条打包路线并存&lt;/b&gt;&lt;br&gt;一键脚本走 resources\windows\meshlab.nsi；README 3.6 的手工路线复用上游 scripts\Windows\internal\2a_portable.sh + 2c_installer.sh（MSYS2）。两条路线互不调用，排查问题前先确认走的是哪条&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4A3A12;strokeColor=#ECC94B;fontColor=#FFFFFF;align=left;verticalAlign=top;spacing=6;spacingLeft=10;fontSize=11;arcSize=4;" vertex="1" parent="1">
           <mxGeometry x="1040" y="540" width="500" height="180" as="geometry" />
         </mxCell>
-        <mxCell id="p4-a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=1;exitY=0.44;entryX=0;entryY=0.75;" edge="1" parent="1" source="p4-s1" target="p4-s2">
+        <mxCell id="p4-a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=1;exitY=0.44;entryX=0;entryY=0.75;" edge="1" parent="1" source="p4-s1" target="p4-s2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p4-a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=1;exitY=0.75;entryX=0;entryY=0.83;" edge="1" parent="1" source="p4-s2" target="p4-s3">
+        <mxCell id="p4-a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=1;exitY=0.75;entryX=0;entryY=0.83;" edge="1" parent="1" source="p4-s2" target="p4-s3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p4-a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=1;exitY=0.83;entryX=0;entryY=0.75;" edge="1" parent="1" source="p4-s3" target="p4-s4">
+        <mxCell id="p4-a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=1;exitY=0.83;entryX=0;entryY=0.75;" edge="1" parent="1" source="p4-s3" target="p4-s4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p4-a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=8;strokeWidth=1;exitX=1;exitY=0.75;entryX=0;entryY=0.58;" edge="1" parent="1" source="p4-s4" target="p4-s5">
+        <mxCell id="p4-a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;exitX=1;exitY=0.75;entryX=0;entryY=0.58;" edge="1" parent="1" source="p4-s4" target="p4-s5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="p4-legend" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B2130;strokeColor=#A9B4C4;" vertex="1" parent="1">

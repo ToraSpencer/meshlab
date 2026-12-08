@@ -65,10 +65,10 @@
         <mxCell id="p5-note" value="eigenlib/ 为 vcg/math 提供线性代数后端（构建期一并编译）；apps/ 内为示例程序，不参与 MeshLab 构建；上游自述：10 万+ 行、GPL、无外部依赖（src/vcglib/README.md）" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#AEB8C6;fontSize=11;fontStyle=2;" vertex="1" parent="1">
           <mxGeometry x="80" y="910" width="1440" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="p5-e1" value="依赖" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" edge="1" parent="1" source="p5-wrap" target="p5-ml">
+        <mxCell id="p5-e1" value="依赖" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" edge="1" parent="1" source="p5-wrap" target="p5-ml">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="p5-e2" value="include 头文件" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=8;strokeWidth=1;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.75;exitY=1;entryX=0.75;entryY=0;" edge="1" parent="1" source="p5-wrap" target="p5-ml">
+        <mxCell id="p5-e2" value="include 头文件" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=open;endFill=0;endSize=12;strokeWidth=2;strokeColor=#A9B4C4;dashed=1;fontSize=11;fontColor=#E6EEF7;labelBackgroundColor=#1B2130;exitX=0.75;exitY=1;entryX=0.75;entryY=0;" edge="1" parent="1" source="p5-wrap" target="p5-ml">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="p5-legend" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B2130;strokeColor=#A9B4C4;" vertex="1" parent="1">
