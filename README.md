@@ -286,14 +286,14 @@ git merge --continue
 
 ## 7. 仓库结构
 
-- [docs](docs)：生成 MeshLab 文档的 doxygen 脚本；
+- [docs](docs)：生成 MeshLab 文档的 doxygen 脚本，以及 [VCGlib 模块导读](docs/vcglib_README.md)；
 - `sample` 与 `textures`：测试用的网格与图像；
 - [resources](resources)：软件及部署系统使用的资源文件；
 - [scripts](scripts)：各平台的构建与部署脚本；
 - [src](src)：MeshLab 及其插件的全部源码；
 - `unsupported`：已不再参与构建的旧插件。
 
-`src` 下依次是 CMake 辅助脚本（`cmake`）、外部库配置（`external`）、公共工具（`common`）、GUI 与核心（`meshlab`）、插件（`meshlabplugins`）、Windows OpenGL 兼容层（`use_cpu_opengl`）以及 VCGlib 子模块（`vcglib`）。
+`src` 下依次是 CMake 辅助脚本（`cmake`）、外部库配置（`external`）、公共工具（`common`）、GUI 与核心（`meshlab`）、插件（`meshlabplugins`）、Windows OpenGL 兼容层（`use_cpu_opengl`）以及 VCGlib 子模块（`vcglib`，[模块导读](docs/vcglib_README.md)）。
 
 ## 8. 许可证
 
